@@ -1,0 +1,3 @@
+interface:
+  display_name: "swissQprint"
+  short_description: "Prepare high-quality swissQprint print files"

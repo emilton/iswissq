@@ -1,0 +1,18 @@
+services:
+  iswissq:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8793:8793"
+    volumes:
+      - studio-data:/data
+      - ./print-folder:/print-folder
+    env_file:
+      - path: .env
+        required: false
+    mem_limit: 3g
+    cpus: 1.5
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  studio-data:
